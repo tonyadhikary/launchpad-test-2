@@ -2,4 +2,4 @@
 name: launchpad-test-2
 image:
   repository: ghcr.io/tonyadhikary/launchpad-test-2
-  tag: "" # written by the release workflow
+  tag: "b1256e9cc937e22ab8a395fb5d250465a0cb5f2d" # written by the release workflow
